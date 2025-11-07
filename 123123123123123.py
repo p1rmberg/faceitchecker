@@ -242,10 +242,8 @@ class StatsMonitor:
         
     async def start(self, update: Update, context: ContextTypes.DEFAULT_TYPE) -> None:
         await update.message.reply_text(
-            "Сап, используй команду /stats <ник> для получения статистики игрока\n"
+            "Здарова, используй команду /stats <ник> для получения статистики игрока\n"
             "Например: /stats p1rmberg\n"
-            "\n"
-            "маратко"
         )
     
     async def get_stats(self, update: Update, context: ContextTypes.DEFAULT_TYPE) -> None:
